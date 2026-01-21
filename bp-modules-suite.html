@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>חבילת מודולים: ONEFLOW 360 Suite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 720px;
+      margin-bottom: 12px;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+      margin-top: 8px;
+    }
+    @media (max-width: 980px) {
+      .modules-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 720px) {
+      .modules-grid { grid-template-columns: minmax(0,1fr); }
+    }
+
+    .module-card {
+      padding: 11px 11px 10px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .module-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+    .module-tagline {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="onebtn-logo.png" alt="ONEBTN logo" />
+        <img class="logo-product" src="oneflow360-logo.png" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">ציר מוצר • חבילת מודולים</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>חבילת מודולים: ONEFLOW 360 Suite</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Modules Suite</div>
+      <h1 class="hero-title">חבילת מודולים: "חבר והפעל"</h1>
+      <p class="hero-subtitle">
+        ONEFLOW 360 בנויה כסט מודולים מחוברים – כל לקוח יכול להתחיל בקטן ולהתרחב.
+        הגישה היא Plug &amp; Play: מחברים מודול, מגדירים קונפיגורציה – ומתחילים לעבוד.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">מבט על</span>
+      <h2>קבוצות המודולים המרכזיות</h2>
+      <p>
+        אפשר לחלק את החבילה לארבע משפחות עיקריות:
+      </p>
+      <ul style="font-size:0.9rem;color:#4b5563;padding-right:18px;">
+        <li><strong>Frontline &amp; Ordering</strong> – כל מה שהלקוח רואה ונוגע בו.</li>
+        <li><strong>Sales &amp; CRM</strong> – כל מה שהסוכנים והנהלה צריכים כדי למכור.</li>
+        <li><strong>Operations &amp; Logistics</strong> – מחסן, ליקוט, נהגים ושילוח.</li>
+        <li><strong>Data, BI &amp; Marketing</strong> – תובנות, קמפיינים ותכנון.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <span class="label">מודולים</span>
+      <h2>רשימת המודולים העיקריים</h2>
+
+      <div class="modules-grid">
+        <div class="module-card">
+          <div class="module-title">פורטל / אפליקציית B2B</div>
+          <div class="module-tagline">הזמנות דיגיטליות ללקוחות עסקיים</div>
+          <p>
+            חנות מקוונת מותאמת ללקוחות עסקיים, כולל מחירים אישיים, קטלוג דינמי,
+            הזמנות חוזרות ומעקב אחרי סטטוס הזמנה.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">B2C / אתר מכירה לצרכן</div>
+          <div class="module-tagline">ערוץ מכירה ישיר לצרכנים</div>
+          <p>
+            אתר מכירה מותאם לצרכן הקצה, עם חוויית קנייה מודרנית, סל קניות,
+            מבצעים ודחיפה למוצרים משלימים.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">מסופון סוכן שטח</div>
+          <div class="module-tagline">Sales App לסוכני מכירות</div>
+          <p>
+            אפליקציה לסוכן שטח לניהול תיק לקוחות, תכנון מסלול יומי,
+            הזמנות מהשטח, גבייה ותיעוד ביקורים.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">CRM &amp; Customer 360</div>
+          <div class="module-tagline">תמונה מלאה על הלקוח</div>
+          <p>
+            פרטי הלקוח, היסטוריית הזמנות, פניות שירות, עסקאות פתוחות,
+            סטטוס גבייה והזדמנויות Upsell.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Marketing &amp; Campaigns</div>
+          <div class="module-tagline">שיווק מונחה נתונים</div>
+          <p>
+            יצירת קמפיינים מותאמים לפי התנהגות הלקוח – מבצעים, חבילות,
+            קידום קטגוריות, והצעות זמן־אמת בפורטל.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Mailing &amp; Communication</div>
+          <div class="module-tagline">דיוור, SMS ו-WhatsApp</div>
+          <p>
+            שליחת מיילים, SMS ו־WhatsApp אוטומטיים על בסיס טריגרים:
+            הזמנה חדשה, חוב פתוח, מבצע רלוונטי ועוד.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Warehouse &amp; Picking</div>
+          <div class="module-tagline">ניהול ליקוט ומחסן</div>
+          <p>
+            מסופון ליקוט, ניהול סבבי ליקוט, איזון בין אזורים,
+            מעקב אחרי חוסרים והפחתת טעויות.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Shipping &amp; Drivers</div>
+          <div class="module-tagline">שילוח ותפעול נהגים</div>
+          <p>
+            תכנון מסלולים, הקצאת משאיות ונהגים, אפליקציית נהג
+            לאישורי מסירה ומעקב סטטוס בזמן אמת.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">BI &amp; Dashboards</div>
+          <div class="module-tagline">מדדים ותובנות</div>
+          <p>
+            לוחות מחוונים למנהלים, דו"חות מכירות, רווחיות, ניצול מלאי,
+            פעילות לקוחות ומדדי שירות.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Screens / Digital Signage</div>
+          <div class="module-tagline">מסכים חכמים לנקודות מכירה</div>
+          <p>
+            ניהול תצוגות דיגיטליות בחנויות ומרכזים לוגיסטיים –
+            מבצעים, תורים, מידע ללקוחות ולצוות.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Integrations &amp; ERP</div>
+          <div class="module-tagline">חיבור לתשתיות קיימות</div>
+          <p>
+            ממשקים ל־ERP, מערכות חשבונאות, מערכות BI חיצוניות ושירותים חיצוניים,
+            כולל API פתוח להרחבות.
+          </p>
+        </div>
+
+        <div class="module-card">
+          <div class="module-title">Independent Management</div>
+          <div class="module-tagline">ONEFLOW כמערכת ניהול מלאה</div>
+          <p>
+            עבור לקוחות קטנים/בינוניים ניתן להפעיל את ONEFLOW 360 כמערכת ניהול עצמאית,
+            גם ללא ERP חיצוני.
+          </p>
+        </div>
+      </div>
+
+      <p class="helper">
+        בהמשך ניתן להוסיף לכל מודול: Screenshots, KPIs וסטטוס ב-Roadmap (LIVE / Beta / Planned).
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

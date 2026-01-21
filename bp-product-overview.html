@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>סקירת מוצר: ONEFLOW 360</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hero-pill {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f3f4ff;
+      border: 1px solid rgba(165,180,252,0.8);
+      color: #1d4ed8;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+      gap: 18px;
+      margin-top: 6px;
+    }
+    @media (max-width: 780px) { .grid-2 { grid-template-columns: minmax(0,1fr); } }
+
+    .value-box {
+      padding: 12px 12px 10px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .value-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="onebtn-logo.png" alt="ONEBTN logo" />
+        <img class="logo-product" src="oneflow360-logo.png" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">ציר מוצר • סקירת מוצר</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>סקירת מוצר: ONEFLOW 360</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Product Overview</div>
+      <h1 class="hero-title">ONEFLOW 360 – למה הלקוח צריך עוד מערכת?</h1>
+      <p class="hero-subtitle">
+        ONEFLOW 360 מחליפה בין 2 ל־8 מערכות קיימות אצל הלקוח, מחברת הכל למערכת אחת
+        ומייצרת תוצאות מדידות: יותר מכירות, פחות עבודה ידנית, יותר שליטה בנתונים.
+      </p>
+      <div class="hero-points">
+        <span class="hero-pill">מערכת אחת להזמנות, מכירות ושיווק</span>
+        <span class="hero-pill">חיבור מלא לתפעול – מחסן, שילוח ונהגים</span>
+        <span class="hero-pill">Data Factory לכל לקוח</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">הבעיה ללקוח</span>
+      <h2>כך נראית היום הפעילות אצל רוב הלקוחות</h2>
+      <p>
+        לקוחות שמוכרים מוצרים עובדים היום על פסיפס של מערכות:
+      </p>
+      <ul>
+        <li>מערכת ERP לניהול מלאי, חשבוניות וגבייה.</li>
+        <li>מערכת הזמנות טלפוניות / מוקד / Excel.</li>
+        <li>מערכת נפרדת לסוכני שטח, אם בכלל.</li>
+        <li>מערכות דיוור, SMS, WhatsApp וקמפיינים.</li>
+        <li>מערכת BI (אם קיימת) שלא תמיד מחוברת לכל מה שקורה.</li>
+      </ul>
+      <p>
+        התוצאה – הרבה עבודה ידנית, כפילויות, מידע שמתפזר וחוסר שקיפות בזמן אמת.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">הפתרון</span>
+      <h2>ONEFLOW 360 – עמוד השדרה הדיגיטלי</h2>
+      <p>
+        ONEFLOW 360 מחברת את כל הפעילות סביב הזמנת מוצר ל"מוח" אחד:
+      </p>
+      <ul>
+        <li>פורטלי הזמנה B2B/B2C ויישומון לסוכני שטח – על אותה פלטפורמה.</li>
+        <li>שכבת תפעול שמדברת עם המחסן, הנהגים והתפוקה היומית.</li>
+        <li>שכבת שיווק ותקשורת שמפעילה קמפיינים לפי התנהגות לקוחות אמיתית.</li>
+        <li>שכבת BI ו־Data שמספקת תובנות ודו"חות ברמת הנהלה.</li>
+      </ul>
+      <p>
+        במקום "לקבץ" פיצ'רים ממערכות שונות, הלקוח מקבל פתרון שלם שמתוכנן לעבוד יחד.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">ערך ללקוח</span>
+      <h2>חמשת הערכים המרכזיים של ONEFLOW 360</h2>
+      <div class="grid-2">
+        <div class="value-box">
+          <div class="value-title">1. תחסכו יותר</div>
+          <p>
+            פחות מערכות לנהל, פחות כפילויות, פחות עבודה ידנית.
+            צוותים יכולים להתמקד בעבודה שמייצרת ערך – לא בניהול אקסלים.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-title">2. תמכרו יותר</div>
+          <p>
+            הלקוחות של הלקוח מקבלים חוויית הזמנה דיגיטלית נוחה,
+            עם הצעות מותאמות, Upsell ו־Cross Sell מובנים.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-title">3. תתייעלו יותר</div>
+          <p>
+            תיעוד מלא של כל פנייה, הזמנה ותהליך – מרמת סוכן בודד ועד רמת מחסן.
+            פחות טעויות, פחות "נפילות בין הכיסאות".
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-title">4. תגדילו את היקף המכירה</div>
+          <p>
+            מסופון סוכן חכם, פעילויות שיווקיות בתוך הפלטפורמה ותשתית
+            להזמנות מתגברות – כולם יחד מגדילים את מחזור המכירות.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-title">5. תישארו רלוונטיים</div>
+          <p>
+            הלקוחות של הלקוח מצפים היום לחוויית דיגיטל. ONEFLOW 360 נותנת לו
+            כלי מודרני שנראה ומתנהג כמו שהוא מצפה ממותג חזק.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-title">תוספת: נתונים כמנוע צמיחה</div>
+          <p>
+            כל פעולה במערכת נרשמת כנתון שניתן ללמוד ממנו. עם הזמן, המערכת
+            הופכת ליותר חכמה – ויודעת להציע מה כדאי לעשות עכשיו.
+          </p>
+        </div>
+      </div>
+      <p class="helper">
+        בעמודי המשך נפרק את הערך הזה למודולים, ארכיטקטורה ותכנית פיננסית.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

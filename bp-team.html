@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>הצוות: הנהלה וליבת החברה • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+      margin-top: 6px;
+    }
+    @media (max-width: 880px) {
+      .team-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 640px) {
+      .team-grid { grid-template-columns: minmax(0,1fr); }
+    }
+
+    .member-card {
+      padding: 12px 12px 10px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+    }
+    .member-name {
+      font-size: 0.94rem;
+      font-weight: 500;
+      margin-bottom: 2px;
+      color: #111827;
+    }
+    .member-role {
+      font-size: 0.82rem;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+    .member-desc {
+      font-size: 0.84rem;
+      color: #4b5563;
+    }
+
+    .structure-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+    @media (max-width: 780px) {
+      .structure-grid { grid-template-columns: minmax(0,1fr); }
+    }
+    .structure-box {
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(209,213,219,0.9);
+      background: #f9fafb;
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .structure-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="PATH_TO_ONEBTN_LOGO" alt="ONEBTN logo" />
+        <img class="logo-product" src="PATH_TO_ONEFLOW_LOGO" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">פרק 3 • הצוות</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>הצוות: הנהלה וליבת החברה</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Team</div>
+      <h1 class="hero-title">הצוות: הנהלה וליבת החברה</h1>
+      <p class="hero-subtitle">
+        מאחורי ONEBTN עומד צוות שחי את השטח – מכירות, פרויקטים, מוצר וטכנולוגיה.
+        המטרה: לחבר בין הבנה עמוקה של הלקוחות לבין בניית פלטפורמה שעומדת בסטנדרט גבוה של מוצר ו-SaaS.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>הנהלה וליבת החברה</h2>
+      <p>
+        זהו הצוות שמוביל את ONEBTN ביום־יום, ומחובר ישירות ללקוחות, למוצר ולמספרים.
+        אפשר לעדכן פה שמות ותפקידים בפועל – כרגע הטקסט מתאר את סוגי התפקידים והאחריות.
+      </p>
+
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="member-name">מנכ"ל / מייסד</div>
+          <div class="member-role">Vision, GTM &amp; לקוחות אסטרטגיים</div>
+          <div class="member-desc">
+            אחראי על החזון, על הכיוון העסקי ועל ניהול קשר שוטף עם לקוחות מפתח ומשקיעים.
+            מחזיק את תמונת ה-360° ומוודא שכל הפעילות מתכנסת אליה.
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">מנהל מוצר ראשי</div>
+          <div class="member-role">ONEFLOW 360 • Product &amp; UX</div>
+          <div class="member-desc">
+            אחראי על תיעדוף פיצ'רים, חוויית משתמש ותכנון Roadmap המוצר –
+            על בסיס פידבק לקוחות, הזדמנויות שוק ויכולות טכנולוגיות.
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">מנהל טכנולוגיות / פיתוח</div>
+          <div class="member-role">Platform, Scale &amp; איכות קוד</div>
+          <div class="member-desc">
+            מוביל את צוותי הפיתוח, האדריכלות והאבטחה. אחראי על יציבות המערכת, סקיילינג,
+            והטמעת טכנולוגיות חדשות (כולל שכבות AI).
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">מנהל Delivery &amp; איטרציות</div>
+          <div class="member-role">פרויקטים, הקמות ותמיכה מתקדמת</div>
+          <div class="member-desc">
+            אחראי על מעבר ממכירה לפרויקט, ניהול איטרציות, Go-Live והעברת המקל לתמיכה שוטפת –
+            עם SLA ברור וצפי ללקוח.
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">מנהל כספים / תכנון עסקי</div>
+          <div class="member-role">פיננסים, תחזיות ודיווח</div>
+          <div class="member-desc">
+            מנהל את המודלים הפיננסיים, תקציבי החברה, מעקב אחר יעדי ARR,
+            ושקיפות לבעלי מניות ולמשקיעים.
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-name">מנהל שיווק &amp; צמיחה</div>
+          <div class="member-role">Brand, Demand &amp; Storytelling</div>
+          <div class="member-desc">
+            אחראי על המסר של ONEBTN בשוק, הובלת קמפיינים, שיתופי פעולה ותמיכה בצוותי המכירות
+            עם חומרים ומערכות נכונות.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>מבנה ארגוני ברמת על</h2>
+      <p>
+        המבנה הארגוני נבנה סביב הדרך שבה הלקוחות חווים את ONEFLOW 360 – מאיתור הצורך,
+        דרך הקמה ועד תמיכה שוטפת. כל פונקציה מחזיקה KPI ברור ותהליך מחובר.
+      </p>
+
+      <div class="structure-grid">
+        <div class="structure-box">
+          <div class="structure-title">ציר GTM &amp; Revenue</div>
+          <p>
+            שיווק, מכירות, Pre-Sale ו-Customer Success – אחראים להביא לקוחות מתאימים,
+            לסגור עסקאות בריאות ולוודא שהלקוח מצליח בפועל עם המערכת.
+          </p>
+        </div>
+        <div class="structure-box">
+          <div class="structure-title">ציר Delivery &amp; Product</div>
+          <p>
+            פרויקטים, הקמות, ניהול איטרציות ומוצר – דואגים שהבטחות המכירה מתורגמות
+            ליישום אמיתי, במוצר אחיד שמתפתח לכלל הלקוחות.
+          </p>
+        </div>
+        <div class="structure-box">
+          <div class="structure-title">ציר Ops, Data &amp; Tech</div>
+          <p>
+            פיתוח, DevOps, Data/BI/AI ותמיכה – אחראים על התשתית, הנתונים, המודלים
+            והאיכות הטכנית של הפלטפורמה.
+          </p>
+        </div>
+        <div class="structure-box">
+          <div class="structure-title">ציר כספים וממשל</div>
+          <p>
+            כספים, משפטי, HR וניהול חברה – אחראים על שקיפות, דיווח, תכנון תקציבי
+            ויצירת סביבת עבודה שמאפשרת לצוותים לצמוח.
+          </p>
+        </div>
+      </div>
+
+      <p class="helper">
+        בעמודי הפורטל הנוספים ניתן להרחיב על כל ציר – עם KPIs, אחריות, תהליכים ותכנית עבודה שנתית.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

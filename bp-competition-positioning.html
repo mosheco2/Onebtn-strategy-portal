@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>תחרות ומיצוב • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+      gap: 16px;
+      margin-top: 6px;
+    }
+    @media (max-width: 780px) { .grid-2 { grid-template-columns: minmax(0,1fr); } }
+
+    .box {
+      padding: 12px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .box-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+
+    .matrix-placeholder {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 14px;
+      border: 1px dashed rgba(156, 163, 175, 0.9);
+      font-size: 0.78rem;
+      color: #6b7280;
+      text-align: center;
+      background: rgba(249, 250, 251, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="onebtn-logo.png" alt="ONEBTN logo" />
+        <img class="logo-product" src="oneflow360-logo.png" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">שוק • תחרות ומיצוב</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>תחרות ומיצוב ONEBTN</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Competition</div>
+      <h1 class="hero-title">תחרות ומיצוב ONEBTN</h1>
+      <p class="hero-subtitle">
+        השוק של פתרונות לעסקים שמוכרים מוצרים מלא בשחקנים – אבל רובם מספקים פתרון
+        נקודתי בלבד: רק B2B, רק סוכנים, רק BI או רק חיבור ל-ERP. ONEBTN ממוקמת
+        כפלטפורמה שמחברת את הכל – עם תפיסה של Data Factory לכל לקוח.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">Landscape</span>
+      <h2>מפת התחרות ברמת קטגוריות</h2>
+      <ul>
+        <li><strong>מערכות ERP</strong> – נותנות בסיס פיננסי ומלאי, אך לא חוויית הזמנה מודרנית ולא תמיד מכירות שטח.</li>
+        <li><strong>פתרונות B2B / B2C נקודתיים</strong> – אתרי הזמנה ללא חיבור עמוק לתפעול ולנתונים.</li>
+        <li><strong>אפליקציות סוכני שטח</strong> – מטפלות בסוכן, אבל לא מנהלות מחסן, שילוח ושיווק.</li>
+        <li><strong>מערכות BI בלבד</strong> – מציגות נתונים, אבל לא מנהלות את התהליך עצמו.</li>
+        <li><strong>פיתוחים פנימיים</strong> – code in-house שבנוי לצורך ספציפי, קשה לתחזוקה ולסקייל.</li>
+      </ul>
+      <p>
+        הלקוח מוצא את עצמו מנהל "אוסף מערכות" במקום פלטפורמה אחת שמחזיקה
+        את כל השרשרת מסדר הזמנה ועד מדדי הנהלה.
+      </p>
+      <div class="matrix-placeholder">
+        כאן ניתן בהמשך לשלב מטריצת תחרות ויזואלית: ציר X – רוחב הפתרון, ציר Y – עומק התמחות במכירת מוצרים, ומיקום ONEBTN ברבעון עליון.
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">Positioning</span>
+      <h2>איך ONEBTN ממוקמת ביחס לתחרות?</h2>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">1. Platform, not Point Solution</div>
+          <p>
+            ONEFLOW 360 מתוכננת כפלטפורמה שלמה – B2B, B2C, סוכנים, מחסן, שילוח, שיווק ו-BI –
+            באותה שפה, על אותו מודל נתונים.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">2. Product-First, לא פרויקט חד-פעמי</div>
+          <p>
+            במקום פיתוחים נקודתיים לכל לקוח, ONEBTN בונה יכולות מוצר שניתנות
+            להדלקה וכיבוי, ומתעדכנות לכלל בסיס הלקוחות.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">3. Focus: עסקים שמוכרים מוצרים</div>
+          <p>
+            המיקוד בלקוחות שמוכרים מוצרים מאפשר עומק תהליכי אמיתי:
+            הנחות מורכבות, סבבי ליקוט, מסלולי נהגים, עונתיות וקטגוריות מוצר.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">4. Data Factory &amp; Star Center</div>
+          <p>
+            בעוד שחלק מהמתחרים רק מציגים דוחות, ONEBTN מתייחסת לכל לקוח כמפעל נתונים חי
+            שמזין מרכז כוכב – בסיס ל-AI, Benchmarking וזירות מסחר עתידיות.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">יתרון יחסי</span>
+      <h2>מה ONEBTN יודעת לתת שהמתחרים מתקשים בו?</h2>
+      <ul>
+        <li>חיבור אמיתי בין צד ההכנסה (מכירות, שיווק) לצד התפעול (מחסן, שילוח).</li>
+        <li>שפה אחת למנהלים – Dashboard אחד במקום רסיסי מידע ממערכות שונות.</li>
+        <li>תפיסה מוצרית שמוכנה לסקייל – במקום "הכל Custom, הכל מיוחד".</li>
+        <li>Roadmap שמבוסס על נתונים מהשטח – מה הלקוחות עושים בפועל, לא רק מה הם אומרים.</li>
+      </ul>
+      <p class="helper">
+        בשלב מתקדם יותר אפשר לצרף גם טבלאות השוואה ספציפיות (ללא שמות שמוסכם שלא מציגים)
+        ולהראות מיפוי מדויק לפי מדדי ביצוע.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>אסטרטגיית Marketplace • ONEFLOW 360</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: "Heebo", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 40%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 80px;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 36px; }
+    .logo-product { height: 30px; opacity: 0.95; }
+
+    .hero {
+      padding: 28px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 12% 0, rgba(56,189,248,0.25), transparent 60%),
+        radial-gradient(circle at 85% 0, rgba(129,140,248,0.2), transparent 65%),
+        #ffffff;
+      box-shadow: 0 22px 55px rgba(148,163,184,0.45);
+      border: 1px solid rgba(209,213,219,0.7);
+      margin-bottom: 34px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: #475569;
+      font-size: 1rem;
+      max-width: 760px;
+    }
+
+    .section {
+      background: #ffffff;
+      padding: 24px 20px;
+      border-radius: 24px;
+      border: 1px solid rgba(209,213,219,0.85);
+      box-shadow: 0 12px 30px rgba(148,163,184,0.42);
+      margin-bottom: 28px;
+    }
+    .section h2 {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 820px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .box {
+      background: #f9fafb;
+      padding: 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(203,213,225,0.9);
+    }
+    .box h3 {
+      margin-bottom: 6px;
+      font-size: 1.1rem;
+      color: #1e293b;
+    }
+    .box ul { padding-right: 20px; }
+    .box ul li { margin-bottom: 6px; }
+
+    .placeholder-graph {
+      margin-top: 18px;
+      height: 220px;
+      border-radius: 18px;
+      border: 1px solid rgba(203,213,225,0.85);
+      background: repeating-linear-gradient(
+        135deg,
+        #e2e8f0,
+        #e2e8f0 10px,
+        #f8fafc 10px,
+        #f8fafc 20px
+      );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top-bar">
+    <div class="brand-block">
+      <img class="logo-main" src="logo_onebtn.png" />
+      <img class="logo-product" src="logo_oneflow.png" />
+    </div>
+  </div>
+
+  <section class="hero">
+    <h1>אסטרטגיית ה‑Marketplace של ONEFLOW 360</h1>
+    <p>
+      מבוסס על שכבת ה‑Data Factory, המערכת הופכת כל לקוח ליחידת מידע חיה. מכאן נוצרת 
+      אסטרטגיית Marketplace דו‑צדדית: ספקים, יצרנים, לקוחות עסקיים ומסחרי‑קצה
+      מתחברים לאקו‑סיסטם אחד — מנוע צמיחה מבוסס מידע.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>החזון: רשת נתונים מרכזית שמחברת בין לקוחות, ספקים ויצרנים</h2>
+    <p>
+      לפי המודל בתכנית, כל לקוח שמצטרף למערכת מגדיל את ה‑Graph: יותר מוצרים, יותר הזמנות,
+      יותר היסטוריה תפעולית. שכבת המידע הזו מאפשרת בנייה של Marketplace דו‑צדדי
+      (Suppliers × Buyers) המבוסס על המלצות, סריקות מלאי, ביקושים ודפוסי רכישה.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>שלושת השכבות שמרכיבות את ה‑Marketplace</h2>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3>1. Marketplace ליצרנים</h3>
+        <ul>
+          <li>חשיפת קטלוג מוצרים ללקוחות B2B.</li>
+          <li>מודל עמלות לפי קטגוריה/מותג.</li>
+          <li>Distribution Data → המלצות מבוססות ביקוש.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>2. Marketplace לספקים</h3>
+        <ul>
+          <li>ספקים מעלים תמחור, זמינות והצעות.</li>
+          <li>חיבור למלאים בזמן אמת.</li>
+          <li>Matching בין ספק ללקוחות בעלי פרופיל צריכה דומה.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="box" style="margin-top:16px;">
+      <h3>3. Marketplace חכם (AI‑Driven)</h3>
+      <ul>
+        <li>מנוע המלצות מלא מבוסס על Data Factory.</li>
+        <li>"לקוחות דומים רכשו" / "מוצרים מספק חלופי".</li>
+        <li>שכבת Smart Pricing בהתאם לביקוש.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>מודל הצמיחה: Multi‑Sided Growth Engine</h2>
+    <p>
+      בתכנית המקורית מוצג Flywheel המורכב מ‑3 שכבות: Product → Adoption → Expansion.
+      בשילוב Marketplace, כל לקוח חדש מגדיל את שני צדי השוק ומייצר Network Effects.
+    </p>
+
+    <div class="placeholder-graph">מקום לגרף Flywheel</div>
+  </section>
+
+  <section class="section">
+    <h2>ערך עסקי משמעותי (מתוך התכנית)</h2>
+    <div class="grid-2">
+      <div class="box">
+        <h3>ללקוחות B2B</h3>
+        <ul>
+          <li>אחידות תפעולית מלאה.</li>
+          <li>מגוון ספקים ומוצרים במקום אחד.</li>
+          <li>הוזלה באמצעות ניתוח ביקושים.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>לספקים ויצרנים</h3>
+        <ul>
+          <li>חשיפה לקהל עסקי חדש.</li>
+          <li>שיפור יכולת חיזוי</li>
+          <li>חיבור למלאי ונתוני צריכה בזמן אמת.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>מי אנחנו? • ONEBTN בקצרה</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    /* top bar */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    /* breadcrumb */
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    /* hero */
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.28), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hero-pill {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f3f4ff;
+      border: 1px solid rgba(165,180,252,0.8);
+      color: #1d4ed8;
+    }
+
+    /* content layout */
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: 24px;
+    }
+    @media (max-width: 860px) {
+      .content-grid { grid-template-columns: minmax(0,1fr); }
+    }
+
+    .section {
+      margin-bottom: 24px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .timeline {
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 6px;
+      align-items: flex-start;
+    }
+    .timeline-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #3b82f6;
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- top bar -->
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="PATH_TO_ONEBTN_LOGO" alt="ONEBTN logo" />
+        <img class="logo-product" src="PATH_TO_ONEFLOW_LOGO" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">פרק 1 • מי אנחנו?</div>
+    </div>
+
+    <!-- breadcrumb -->
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>מי אנחנו? ONEBTN בקצרה</span>
+    </div>
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-kicker">Company Story</div>
+      <h1 class="hero-title">מי אנחנו? ONEBTN בקצרה</h1>
+      <p class="hero-subtitle">
+        ONEBTN צמחה מתוך השטח – מתוך עבודה יומיומית עם חברות שמוכרות מוצרים,
+        מתמודדות עם מחסור בכוח אדם, וצריכות להפעיל 2–8 מערכות כדי לעשות משהו פשוט:
+        למכור, לספק ולדעת מה קורה בעסק.
+      </p>
+      <div class="hero-points">
+        <span class="hero-pill">מגיעים מעולם הלקוחות</span>
+        <span class="hero-pill">מיקוד בעסקים שמוכרים מוצרים</span>
+        <span class="hero-pill">חיבור בין מכירות, שיווק ותפעול</span>
+        <span class="hero-pill">Data Factory לכל לקוח</span>
+      </div>
+    </section>
+
+    <!-- content -->
+    <div class="content-grid">
+      <div>
+        <section class="section">
+          <span class="label">מאיפה הגענו</span>
+          <h2>הרקע של המייסדים והחברה</h2>
+          <p>
+            מייסדי ONEBTN הגיעו מעולמות השטח – ניהול מכירות, תפעול ופרויקטי מערכות מידע
+            אצל חברות שמוכרות מוצרים. לאורך שנים ראינו את אותה תמונה חוזרת:
+          </p>
+          <ul>
+            <li>לקוחות עובדים על מערכות מפוזרות – הזמנות, ERP, CRM, Excel, מערכות ביתיות.</li>
+            <li>אין "מסך אחד" שמראה את כל התמונה העסקית בזמן אמת.</li>
+            <li>הארגון תלוי באנשים ספציפיים שמחזיקים ידע בראש, ולא בתהליכים סדורים.</li>
+          </ul>
+          <p>
+            מתוך הכאב הזה נולדה ההבנה שצריך מערכת אחת, מודולרית וגמישה, שתהפוך לעמוד השדרה
+            הדיגיטלי של הלקוח – ולא עוד מערכת אחת שמוסיפים לערימה.
+          </p>
+        </section>
+
+        <section class="section">
+          <span class="label">הבעיה שזיהינו</span>
+          <h2>למה אי אפשר להמשיך לעבוד כרגיל</h2>
+          <p>
+            העולם העסקי נע קדימה בקצב מהיר: דיגיטל, אוטומציה, מחסור בכוח אדם, עלויות שנשחקות.
+            הלקוחות שלנו נדרשים:
+          </p>
+          <ul>
+            <li>להגדיל מכירות בלי להגדיל משמעותית כוח אדם.</li>
+            <li>להציע חוויית הזמנה דיגיטלית ללקוחות קיימים וחדשים.</li>
+            <li>לשמור על רווחיות למרות עליית עלויות תפעול.</li>
+          </ul>
+          <p>
+            מערכות חלקיות או “טלאי על טלאי” לא מחזיקות לטווח ארוך. צריך פלטפורמה אחת
+            שמחברת את כל השכבות ויודעת לצמוח יחד עם העסק.
+          </p>
+        </section>
+      </div>
+
+      <div>
+        <section class="section">
+          <span class="label">הפתרון התפיסתי</span>
+          <h2>מה ONEBTN רוצה להיות ללקוחות</h2>
+          <p>
+            ONEBTN שואפת להיות <strong>"עמוד השדרה הדיגיטלי"</strong> של עסקים שמוכרים מוצרים:
+          </p>
+          <ul>
+            <li>מערכת אחת לניהול הזמנות, מכירות, שיווק ותפעול.</li>
+            <li>ממשק אחד לכל הצוות – הנהלה, סוכנים, שירות, מחסן, נהגים.</li>
+            <li>שכבת נתונים אחת שמחברת הכל ויוצרת תובנות פעולה.</li>
+          </ul>
+          <p>
+            לכן הקמנו את ONEFLOW 360 – פלטפורמה שמאפשרת לכל לקוח
+            להפוך ל"מפעל נתונים חי", כחלק מרשת רחבה של לקוחות ONEBTN.
+          </p>
+        </section>
+
+        <section class="section">
+          <span class="label">ציר הזמן</span>
+          <h2>הדרך שעשינו עד היום</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>גילוי הבעיה בשטח – עבודה עם לקוחות גדולים ומשלוחי מוצרים בהיקפים גבוהים.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>פיתוח ראשוני של ONEFLOW 360 כפתרון B2B להזמנות ומכירות.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>הרחבת הפלטפורמה למודולים נוספים – מחסן, שילוח, BI, CRM ושיווק.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>בניית תכנית אסטרטגית 2025–2029 – מעבר מפתרון נקודתי לפלטפורמה גלובלית.</div>
+            </div>
+          </div>
+          <p class="helper">
+            בפרקים הבאים בפורטל נצלול לערכים, חזון, מוצר, שוק ותכנית פיננסית –
+            כולם יושבים על הסיפור שראית כאן.
+          </p>
+        </section>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

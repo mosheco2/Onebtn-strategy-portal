@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>למה עכשיו? • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+      gap: 16px;
+      margin-top: 6px;
+    }
+    @media (max-width: 780px) { .grid-2 { grid-template-columns: minmax(0,1fr); } }
+
+    .box {
+      padding: 12px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .box-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="onebtn-logo.png" alt="ONEBTN logo" />
+        <img class="logo-product" src="oneflow360-logo.png" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">שוק • למה עכשיו?</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>למה עכשיו?</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Why Now</div>
+      <h1 class="hero-title">למה עכשיו זה הזמן של ONEBTN?</h1>
+      <p class="hero-subtitle">
+        השוק שבו ONEFLOW 360 פועלת עובר שינוי עמוק: מחסור בכוח אדם, דרישה גוברת לדיגיטל,
+        ושחיקה ברווחיות. ההזדמנות – לבנות את עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים,
+        בדיוק ברגע שבו הם חייבים לעשות קפיצה קדימה.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">מקרו</span>
+      <h2>מגמות מאקרו שמייצרות חלון הזדמנויות</h2>
+      <ul>
+        <li><strong>מחסור בכוח אדם</strong> – קשה יותר לגייס ולהחזיק נציגי שירות, סוכני שטח ועובדי מחסן.</li>
+        <li><strong>עליית עלויות</strong> – שכר, לוגיסטיקה, אנרגיה ושטחי אחסון עולים.</li>
+        <li><strong>ציפייה לחוויית דיגיטל</strong> – לקוחות B2B מצפים לחוויית הזמנה כמו באיקומרס B2C.</li>
+        <li><strong>לחץ על רווחיות</strong> – אי אפשר להמשיך לעבוד "אותו דבר" ולהישאר רלוונטיים.</li>
+      </ul>
+      <p>
+        כל אלו יוצרים צורך ברור: למכור יותר ולתפעל יותר – עם פחות אנשים ויותר אוטומציה.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">טכנולוגיה</span>
+      <h2>מגמות טכנולוגיות שמאפשרות את ONEFLOW 360</h2>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">1. ענן ו-SaaS כסטנדרט</div>
+          <p>
+            לקוחות רגילים היום לעבוד עם מערכות SaaS בענן – נגישות מכל מקום,
+            מודל מנוי גמיש, עדכונים שוטפים. זה פותח דלת להטמעה מהירה של ONEFLOW 360.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">2. יכולות אינטגרציה מתקדמות</div>
+          <p>
+            סטנדרטים כמו API REST, Webhooks ומחברי ERP מוכנים מאפשרים חיבור מהיר
+            בין ONEFLOW 360 לבין מערכות קיימות אצל הלקוח.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">3. BI ו-AI זמינים</div>
+          <p>
+            תשתיות נתונים וטכנולוגיות AI הפכו נגישות וזולות יחסית.
+            זה מאפשר להפוך נתונים גולמיים לצעד הבא שהלקוח צריך לעשות – בזמן אמת.
+          </p>
+        </div>
+        <div class="box">
+          <div class="box-title">4. ציפייה ל-Automation</div>
+          <p>
+            מנהלים וצוותים מחפשים מערכות שחוסכות להם זמן – לא עוד מערכת שצריך "להאכיל".
+            ONEFLOW 360 יושבת בדיוק על ציפייה זו.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">Pain Point</span>
+      <h2>הכאבים בשטח – למה הלקוחות צריכים פתרון עכשיו</h2>
+      <p>
+        מתוך עבודה עם לקוחות, עולים אותם כאבים שוב ושוב:
+      </p>
+      <ul>
+        <li>אין ערוץ הזמנה דיגיטלי אמיתי – שיחות טלפון, WhatsApp ואקסלים שולטות.</li>
+        <li>הנתונים מפוזרים – אין "מסך אחד" שמראה מה קורה בעסק ברגע זה.</li>
+        <li>המערכות לא מדברות – הזמנות, מחסן, שילוח וגבייה לא מחוברים טוב.</li>
+        <li>צוותי מכירה עסוקים ב"כיבוי שריפות" במקום בפיתוח מכירות.</li>
+      </ul>
+      <p>
+        כשמוסיפים על זה מחסור בכוח אדם – ברור שהדרך היחידה להתקדם היא מערכת אחת
+        שמחברת הכל ומורידה עומס מהצוות.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">חלון זמן</span>
+      <h2>למה ONEBTN צריכה לזוז עכשיו?</h2>
+      <ul>
+        <li>הלקוחות מוכנים – המיינדסט הארגוני כבר פתוח לדיגיטל ול-SaaS.</li>
+        <li>המתחרים עדיין מפוזרים – הרבה פתרונות נקודתיים, מעט פלטפורמות שלמות.</li>
+        <li>טכנולוגיית הענן וה-AI זמינה וזולה מספיק כדי לבנות פלטפורמה משמעותית.</li>
+        <li>החברה נמצאת בשלב שבו אפשר לרוץ מהר – בלי משקל עודף של ארגון ענק.</li>
+      </ul>
+      <p class="helper">
+        בשקפים לכנס אפשר להפוך את החלק הזה לציר זמן, מפת מגמות וקייסים קצרצרים מהשטח.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

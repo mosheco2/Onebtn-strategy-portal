@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>סיפורי לקוח • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 40%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.75;
+    }
+    a { color: #2563eb; text-decoration: none; }
+
+    .page {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 24px 16px 80px;
+    }
+
+    /* TOP */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 34px; }
+    .logo-product { height: 28px; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; }
+    .brand-text-main {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .brand-text-tagline {
+      font-size: 0.78rem;
+      color: #475569;
+    }
+    .tag-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: white;
+      border: 1px solid rgba(148,163,184,0.6);
+      font-size: 0.8rem;
+      box-shadow: 0 4px 10px rgba(148,163,184,0.35);
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      font-size: 0.82rem;
+      color: #64748b;
+      margin: 10px 0 18px;
+    }
+    .breadcrumb a { color: #2563eb; }
+
+    /* HERO */
+    .hero {
+      padding: 26px 22px 28px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 12% 0, rgba(56,189,248,0.25), transparent 60%),
+        radial-gradient(circle at 85% 0, rgba(129,140,248,0.2), transparent 65%),
+        #ffffff;
+      box-shadow: 0 22px 55px rgba(148,163,184,0.5);
+      border: 1px solid rgba(209,213,219,0.7);
+      margin-bottom: 34px;
+    }
+    .hero-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+    .hero-title {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 1rem;
+      color: #475569;
+      max-width: 720px;
+    }
+
+    /* Section */
+    .section {
+      background: #ffffff;
+      border-radius: 26px;
+      border: 1px solid rgba(209,213,219,0.85);
+      box-shadow: 0 12px 30px rgba(148,163,184,0.4);
+      padding: 22px 20px 20px;
+      margin-bottom: 28px;
+    }
+    .section h2 {
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .section p {
+      font-size: 1rem;
+      color: #475569;
+      margin-bottom: 10px;
+    }
+
+    /* KPI GRID */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+    .kpi-box {
+      padding: 14px;
+      border-radius: 18px;
+      background: #f8fafc;
+      border: 1px solid rgba(209,213,219,0.8);
+      text-align: center;
+    }
+    .kpi-number {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin-bottom: 4px;
+    }
+    .kpi-label {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    /* Case Box */
+    .case-box {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 20px;
+      background: #f9fafb;
+      border: 1px solid rgba(203,213,225,0.9);
+    }
+    .case-header {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .case-box ul {
+      padding-right: 20px;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+    .case-box ul li { margin-bottom: 6px; }
+
+    .voice-box {
+      padding: 16px;
+      margin-top: 14px;
+      border-radius: 18px;
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+    }
+    .voice-box p {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    .voice-author {
+      font-size: 0.85rem;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    /* Graph Placeholder */
+    .graph-area {
+      margin-top: 18px;
+      height: 200px;
+      border-radius: 18px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #e2e8f0,
+        #e2e8f0 10px,
+        #f8fafc 10px,
+        #f8fafc 20px
+      );
+      border: 1px solid rgba(203,213,225,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="logo_onebtn.png" alt="ONEBTN" />
+        <img class="logo-product" src="logo_oneflow.png" alt="ONEFLOW 360" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עבר מהפכה דיגיטלית בעסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">לקוחות • תוצאות • Case Studies</div>
+    </div>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל תכנית עבודה ואסטרטגיה</a> › סיפורי לקוח
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-kicker">Case Studies</div>
+      <h1 class="hero-title">סיפורי לקוח — תוצאות אמיתיות מהשטח</h1>
+      <p class="hero-subtitle">
+        ONEFLOW 360 מייצרת שינוי מבוסס-נתונים אצל לקוחות עסקיים: יותר הזמנות, פחות עומס,
+        תפעול מסודר ושקט תפעולי. כל הסיפורים בדף זה מבוססים ישירות על נתוני אמת מתוך פעילות אמיתית.
+      </p>
+    </section>
+
+    <!-- GETTER -->
+    <section class="section">
+      <h2>Getter Group — 10 חברות, תפעול אחוד, קפיצה בהזמנות</h2>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-number">350</div>
+          <div class="kpi-label">הזמנות דיגיטליות ביום</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">+40%</div>
+          <div class="kpi-label">גידול בהזמנות Self-service</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">-30%</div>
+          <div class="kpi-label">חיסכון בכוח אדם</div>
+        </div>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">האתגר</div>
+        <ul>
+          <li>10 חברות־בת עם מערכות מפוצלות.</li>
+          <li>חוסר רציפות תפעולית בין נקודות מכירה.</li>
+          <li>אי־אחידות בקטלוג, הזמנות ומידע.</li>
+        </ul>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">הפתרון</div>
+        <ul>
+          <li>Marketplace ממותג מלא.</li>
+          <li>Self-ordering ללקוחות עסקיים.</li>
+          <li>מודול סוכן מכירות.</li>
+          <li>מודולי שיווק ותקשורת.</li>
+        </ul>
+      </div>
+
+      <div class="voice-box">
+        <p>“היום יש לנו ממשק דיגיטלי מתקדם שמרכז את כל פעילות המכירה וההזמנות… ומשפר משמעותית את עבודת כוח האדם.”</p>
+        <div class="voice-author">– קובי זהר, VP Getter Group</div>
+      </div>
+
+      <div class="graph-area">מקום לגרף Before/After</div>
+    </section>
+
+    <!-- PIZZA MARKET -->
+    <section class="section">
+      <h2>Pizza Market — דיגיטציה מושלמת של תפעול ומכירות</h2>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-number">170</div>
+          <div class="kpi-label">הזמנות ביום</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">70%</div>
+          <div class="kpi-label">Self-service בהזמנות</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">-2</div>
+          <div class="kpi-label">משרות שנחסכו</div>
+        </div>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">האתגר</div>
+        <ul>
+          <li>תהליכים ידניים מפוזרים.</li>
+          <li>ניהול מלאי באמצעות אקסל.</li>
+          <li>חוסר רציפות בין מטבח, מחסן וסניפים.</li>
+        </ul>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">הפתרון</div>
+        <ul>
+          <li>Self-ordering מלא.</li>
+          <li>Picking וליקוט הזמנות.</li>
+          <li>סוכן מכירות.</li>
+          <li>כלי שיווק דיגיטליים.</li>
+        </ul>
+      </div>
+
+      <div class="voice-box">
+        <p>“קיבלנו פתרון end-to-end אמיתי… המערכת מחליפה שתי משרות מלאות.”</p>
+        <div class="voice-author">– אוריאל סויד, VP Sales Pizza Market</div>
+      </div>
+
+      <div class="graph-area">מקום לגרף Before/After</div>
+    </section>
+
+    <!-- DOMICIL -->
+    <section class="section">
+      <h2>Domicil — סידור מחדש של שרשרת הערך</h2>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-number">400</div>
+          <div class="kpi-label">הזמנות ביום</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">-35%</div>
+          <div class="kpi-label">פחות שגיאות ושיחות</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-number">+20%</div>
+          <div class="kpi-label">צמיחה במכירות</div>
+        </div>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">האתגר</div>
+        <ul>
+          <li>הזמנות טלפוניות מרובות.</li>
+          <li>עומס על שירות הלקוחות.</li>
+          <li>חשיפה נמוכה של קטלוג.</li>
+        </ul>
+      </div>
+
+      <div class="case-box">
+        <div class="case-header">הפתרון</div>
+        <ul>
+          <li>מערכת הזמנות Self-ordering.</li>
+          <li>מודול סוכן.</li>
+          <li>מודולי שיווק.</li>
+        </ul>
+      </div>
+
+      <div class="voice-box">
+        <p>“כל תהליך ההזמנה והמכירה עבר מהפכה — פחות שיחות, יותר סדר, רציפות מצוינת.”</p>
+        <div class="voice-author">– לירן פורמן, Domicil</div>
+      </div>
+
+      <div class="graph-area">מקום לגרף Before/After</div>
+    </section>
+
+  </div>
+</body>
+</html>

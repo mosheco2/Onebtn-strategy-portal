@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>גודל שוק ו-ICP • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hero-pill {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f3f4ff;
+      border: 1px solid rgba(165,180,252,0.8);
+      color: #1d4ed8;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+      gap: 16px;
+      margin-top: 6px;
+    }
+    @media (max-width: 780px) { .grid-2 { grid-template-columns: minmax(0,1fr); } }
+
+    .box {
+      padding: 12px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+    .box-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="onebtn-logo.png" alt="ONEBTN logo" />
+        <img class="logo-product" src="oneflow360-logo.png" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">שוק • גודל שוק ו-ICP</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>גודל שוק, סגמנטים ו-ICP</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Market &amp; ICP</div>
+      <h1 class="hero-title">גודל שוק, סגמנטים ולקוח אידיאלי (ICP)</h1>
+      <p class="hero-subtitle">
+        ONEFLOW 360 פונה לעולם רחב של חברות שמוכרות מוצרים – מפעלי ייצור, סיטונאים,
+        יבואנים וקמעונאים. המשותף לכולם: הם צריכים למכור יותר, להרוויח יותר,
+        ולעשות את זה עם פחות אנשים ויותר דיגיטל.
+      </p>
+      <div class="hero-points">
+        <span class="hero-pill">עסקים שמוכרים מוצרים</span>
+        <span class="hero-pill">B2B + B2C</span>
+        <span class="hero-pill">מיקוד ב-Mid Market</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">הגדרה</span>
+      <h2>הגדרת שוק המטרה</h2>
+      <p>
+        שוק המטרה של ONEBTN הוא עסקים שמוכרים מוצרים פיזיים, עם מחזור מכירות שנתי
+        מוגדר מראש (לפי התכנית העסקית), ושיש להם:
+      </p>
+      <ul>
+        <li>מאות עד עשרות אלפי פריטים בקטלוג.</li>
+        <li>מאות עד אלפי לקוחות פעילים.</li>
+        <li>תמהיל מכירות דרך נציגים, סוכני שטח, טלמרקטינג וערוצים דיגיטליים.</li>
+      </ul>
+      <p>
+        המיקוד ההתחלתי הוא בלקוחות באזורי הפעילות הראשוניים (לפי התכנית)
+        עם יכולת התרחבות לאזורים גאוגרפיים נוספים לאחר הוכחת מודל.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">סגמנטים</span>
+      <h2>סגמנטציה ראשונית של השוק</h2>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">לפי סוג פעילות</div>
+          <ul>
+            <li>סיטונאים ויבואנים – מוכרים לחנויות ולנקודות מכירה.</li>
+            <li>יצרנים – מוכרים למפיצים, סיטונאים ולעיתים ישירות ללקוחות.</li>
+            <li>רשתות קמעונאיות – משלבות אונליין ואופליין.</li>
+            <li>מרכזים לוגיסטיים המספקים שירותי ליקוט ושילוח.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="box-title">לפי מורכבות דיגיטלית</div>
+          <ul>
+            <li>חברות ללא ערוץ דיגיטלי – הכל טלפוני / סוכנים.</li>
+            <li>חברות עם אתר בסיסי – ללא חיבור ל-ERP/פעילות שטח.</li>
+            <li>חברות עם מספר מערכות נפרדות – מחפשות איחוד.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="helper">
+        בשלב הבא ניתן לחדד את הסגמנטים עם נתוני שוק מדויקים (TAM/SAM/SOM)
+        לפי ענפים וגאוגרפיה, בהתאם לתכנית הפיננסית.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">ICP</span>
+      <h2>Ideal Customer Profile – איך נראה "לקוח חלומי"?</h2>
+      <p>
+        ה-ICP של ONEBTN מוגדר כעסק שמוכר מוצרים, עם מאפיינים כגון:
+      </p>
+      <ul>
+        <li>מחזור שנתי בטווח היעד (כמוגדר במודל העסקי).</li>
+        <li>צוות מכירות שטח פעיל / מוקד מכירה טלפונית.</li>
+        <li>כאב אמיתי בניהול הזמנות, ליקוט, שילוח וגבייה.</li>
+        <li>ראש פתוח לשינוי תהליכים והטמעת דיגיטל.</li>
+        <li>נהלה שמעוניינת בנתונים ובמדדים – לא רק "לשרוד את היום".</li>
+      </ul>
+      <p>
+        לקוח כזה יכול להטמיע את ONEFLOW 360 במספר חודשים,
+        לראות מדדי תוצאה ראשונים ולהפוך לרפרנס לשוק.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">אסטרטגיית חדירה</span>
+      <h2>איך נכנסים לשוק בפועל?</h2>
+      <p>בהתאם לתכנית העסקית, אסטרטגיית החדירה מתבססת על:</p>
+      <ul>
+        <li>זיהוי "Beachhead" – סגמנט ראשוני שבו יש יתרון יחסי וניסיון מוכח.</li>
+        <li>עבודה עם לקוחות עוגן – לקוחות שיכולים לשמש רפרנס וצמיחה אורגנית.</li>
+        <li>Partnerים / אינטגרטורים בענף – מחברים לקוחות נוספים לפלטפורמה.</li>
+        <li>שיווק ממוקד סביב כאבים ברורים: כוח אדם, טעויות, חוסר שליטה.</li>
+      </ul>
+      <p class="helper">
+        בשקפים לכנס אפשר להפוך את הדף הזה לגרף TAM/SAM/SOM ולטבלאות לפי ענפים.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>

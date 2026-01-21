@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>חזון, מטרה וערכי ליבה • ONEBTN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Heebo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e0f2fe 0, #f3f4f6 38%, #f9fafb 100%);
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-main { height: 32px; object-fit: contain; }
+    .logo-product { height: 26px; object-fit: contain; opacity: 0.95; }
+    .brand-text { display: flex; flex-direction: column; gap: 0; }
+    .brand-text-main { font-size: 0.86rem; color: #020617; font-weight: 500; }
+    .brand-text-tagline { font-size: 0.78rem; color: #6b7280; }
+
+    .tag-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      color: #111827;
+      box-shadow: 0 4px 12px rgba(148, 163, 184, 0.5);
+    }
+
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: #6b7280;
+      margin: 4px 0 14px;
+    }
+    .breadcrumb a { color: #2563eb; }
+    .breadcrumb-sep { margin: 0 4px; }
+
+    .hero {
+      padding: 20px 18px 22px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 10% 0, rgba(56, 189, 248, 0.25), transparent 55%),
+        radial-gradient(circle at 90% 0, rgba(129, 140, 248, 0.3), transparent 60%),
+        #ffffff;
+      box-shadow: 0 18px 46px rgba(148, 163, 184, 0.6);
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      margin-bottom: 26px;
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .hero-subtitle {
+      font-size: 0.94rem;
+      color: #4b5563;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hero-pill {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f3f4ff;
+      border: 1px solid rgba(165,180,252,0.8);
+      color: #1d4ed8;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding: 16px 16px 14px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      box-shadow: 0 10px 26px rgba(148, 163, 184, 0.45);
+    }
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .section p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .section ul {
+      font-size: 0.9rem;
+      color: #4b5563;
+      padding-right: 18px;
+      margin-bottom: 4px;
+    }
+    .section ul li { margin-bottom: 4px; }
+
+    .label {
+      display: inline-block;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 6px;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+      margin-top: 8px;
+    }
+    @media (max-width: 780px) {
+      .values-grid { grid-template-columns: minmax(0,1fr); }
+    }
+    .value-box {
+      padding: 12px 12px 10px;
+      border-radius: 16px;
+      background: #f9fafb;
+      border: 1px solid rgba(209,213,219,0.9);
+    }
+    .value-title {
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+    .value-desc {
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+
+    .helper {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <div class="top-bar">
+      <div class="brand-block">
+        <img class="logo-main" src="PATH_TO_ONEBTN_LOGO" alt="ONEBTN logo" />
+        <img class="logo-product" src="PATH_TO_ONEFLOW_LOGO" alt="ONEFLOW 360 logo" />
+        <div class="brand-text">
+          <span class="brand-text-main">ONEBTN • ONEFLOW 360</span>
+          <span class="brand-text-tagline">עמוד השדרה הדיגיטלי של עסקים שמוכרים מוצרים</span>
+        </div>
+      </div>
+      <div class="tag-pill">פרק 2 • חזון וערכים</div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="strategy-portal.html">פורטל אסטרטגיה ותכנית עבודה</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>חזון, מטרה וערכי ליבה</span>
+    </div>
+
+    <section class="hero">
+      <div class="hero-kicker">Vision &amp; Values</div>
+      <h1 class="hero-title">חזון, מטרה וערכי ליבה</h1>
+      <p class="hero-subtitle">
+        החזון של ONEBTN פשוט: להפוך לכל עסק שמוכר מוצרים את העמוד הדיגיטלי שמחזיק את
+        ההזמנות, המכירות, השיווק, התפעול והנתונים – במערכת אחת, שחושבת יחד עם הלקוח.
+      </p>
+      <div class="hero-points">
+        <span class="hero-pill">מערכת אחת במקום 2–8 מערכות</span>
+        <span class="hero-pill">כל לקוח = מפעל נתונים חי</span>
+        <span class="hero-pill">פוקוס על תוצאות עסקיות, לא על פיצ'רים</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="label">Vision</span>
+      <h2>חזון: עמוד השדרה הדיגיטלי של עולם הסחר במוצרים</h2>
+      <p>
+        להיות הפלטפורמה שמאפשרת לכל עסק שמוכר מוצרים – קמעונאי, סיטונאי, יצרן –
+        לנהל את כל שרשרת הערך הדיגיטלית שלו ממקום אחד:
+      </p>
+      <ul>
+        <li>הזמנות פרונטליות, טלפוניות ודיגיטליות – באותו "מוח" מרכזי.</li>
+        <li>חיבור בין מכירות שטח, מוקדי שירות, מחסן ושילוח – ללא "חורים שחורים" בדרך.</li>
+        <li>הפיכת הנתונים מצבר דיווחים – למערכת שמציעה מה לעשות עכשיו.</li>
+      </ul>
+      <p>
+        בטווח הארוך – ONEFLOW 360 הופכת לסטנדרט ניהולי בעולם שבו "מערכות רבות"
+        מוחלפות ב"פלטפורמה אחת חכמה" לכל מה שקשור להזמנת וניהול מוצרים.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">Mission</span>
+      <h2>Mission: להפוך כל לקוח למפעל נתונים חי</h2>
+      <p>
+        המשימה היומיומית שלנו היא לקחת כל לקוח ולהפוך אותו מ"ארגון שעובד על הרבה מערכות"
+        ל-<strong>מפעל נתונים חי</strong> שמייצר:
+      </p>
+      <ul>
+        <li>יותר הזמנות דיגיטליות ופעילות עצמאית של הלקוחות שלו.</li>
+        <li>פחות עבודה ידנית ותלות באנשים ספציפיים.</li>
+        <li>שקיפות בזמן אמת על מה קורה בעסק – מרמת הזמנה בודדת עד רמת הנהלה.</li>
+      </ul>
+      <p>
+        אנו עושים זאת דרך ONEFLOW 360, בעזרת חיבור מודולים, תהליכי הטמעה מנוהלים
+        ותפיסה מוצרית שמעדיפה קונפיגורציה על פני פיתוח ייעודי בכל פינה.
+      </p>
+    </section>
+
+    <section class="section">
+      <span class="label">Values</span>
+      <h2>ערכי ליבה שמנחים את ONEBTN</h2>
+      <div class="values-grid">
+        <div class="value-box">
+          <div class="value-title">Product-First</div>
+          <div class="value-desc">
+            מפתרים בעיות דרך המוצר – לא דרך עוד פיתוח "חד פעמי".
+            כל שיפור נבחן דרך השאלה: האם הוא משרת גם את שאר הלקוחות?
+          </div>
+        </div>
+        <div class="value-box">
+          <div class="value-title">Data-Driven</div>
+          <div class="value-desc">
+            החלטות מתקבלות על בסיס נתונים – אצלנו ואצל הלקוחות.
+            מדדים ברורים, לוחות מחוונים ותהליכי למידה מסודרים.
+          </div>
+        </div>
+        <div class="value-box">
+          <div class="value-title">Partnership</div>
+          <div class="value-desc">
+            הלקוחות נתפסים כשותפים – אנחנו גדלים יחד, עם אינטרס משותף:
+            שהם ימכרו יותר, ירוויחו יותר ויישארו איתנו שנים קדימה.
+          </div>
+        </div>
+        <div class="value-box">
+          <div class="value-title">Simplicity</div>
+          <div class="value-desc">
+            ממשקים פשוטים, שפה ברורה ותהליכים קצרים.
+            מורכבות קיימת מאחורי הקלעים – לא אצל המשתמש.
+          </div>
+        </div>
+        <div class="value-box">
+          <div class="value-title">Ownership</div>
+          <div class="value-desc">
+            כל פונקציה בחברה מחזיקה אחריות מלאה על התוצאה שלה – מהגדרת החזון
+            ועד רמת SLA ללקוח בודד.
+          </div>
+        </div>
+        <div class="value-box">
+          <div class="value-title">Long-Term</div>
+          <div class="value-desc">
+            החלטות מתקבלות עם מבט קדימה – בניית פלטפורמה רחבה ולא "עוד פיצ'ר"
+            לטווח קצר בלבד.
+          </div>
+        </div>
+      </div>
+      <p class="helper">
+        ערכים אלו משמשים כבסיס למסרים שיווקיים, לתרבות הארגונית ולדרך שבה
+        אנחנו בונים את המוצר ותכנית העבודה הרב־שנתית.
+      </p>
+    </section>
+
+  </div>
+</body>
+</html>
